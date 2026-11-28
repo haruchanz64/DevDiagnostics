@@ -1,0 +1,24 @@
+{
+  "name": "DevQAToolkit.Editor",
+  "rootNamespace": "DevQAToolkit.Editor",
+  "references": [
+    "DevQAToolkit.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [
+    {
+      "name": "com.unity.inputsystem",
+      "expression": "1.0.0",
+      "define": "DEVQA_INPUT_SYSTEM"
+    }
+  ],
+  "noEngineReferences": false
+}
