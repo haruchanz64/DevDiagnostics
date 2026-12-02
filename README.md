@@ -1,6 +1,6 @@
 # DevQAToolkit
 
-Unified Unity 6 developer QA suite combining an always-active **In-Game Bug Reporter & Repro Capture** system with a release-stripped **Debug Command Console** and a **UI Toolkit Editor Workbench**.
+Unity 6 developer QA suite combining an always-active In-Game Bug Reporter & Repro Capture system with a release-stripped Debug Command Console and a UI Toolkit Editor Workbench.
 
 ## Highlights
 
