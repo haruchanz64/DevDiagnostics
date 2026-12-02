@@ -1,6 +1,6 @@
 using System;
 
-namespace DevQAToolkit.Commands
+namespace Haru.Diagnostics.Commands
 {
     /// <summary>
     /// Marks a static or instance method for discovery and registration by <see cref="Console.DebugCommandRegistry"/>.

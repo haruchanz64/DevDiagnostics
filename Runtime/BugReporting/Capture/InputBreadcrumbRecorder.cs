@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace DevQAToolkit.BugReporting
+namespace Haru.Diagnostics.BugReporting
 {
     /// <summary>
     /// Records timestamped player input breadcrumbs into a fixed-capacity <see cref="RingBuffer{T}"/>

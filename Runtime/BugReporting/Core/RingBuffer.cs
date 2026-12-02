@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace DevQAToolkit.BugReporting
+namespace Haru.Diagnostics.BugReporting
 {
     /// <summary>
     /// Thread-safe fixed-capacity ring buffer that overwrites the oldest items when full,

@@ -2,7 +2,7 @@ using System;
 using System.Globalization;
 using UnityEngine;
 
-namespace DevQAToolkit.Commands
+namespace Haru.Diagnostics.Commands
 {
     /// <summary>
     /// Helper for converting string command arguments into strongly typed values using invariant culture.

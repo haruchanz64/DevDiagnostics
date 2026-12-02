@@ -1,8 +1,8 @@
-using DevQAToolkit.Console;
+using Haru.Diagnostics.Console;
 using UnityEditor;
 using UnityEngine;
 
-namespace DevQAToolkit.Editor
+namespace Haru.Diagnostics.Editor
 {
     /// <summary>
     /// Scene setup menu items and helpers for creating or selecting a <see cref="DevConsoleController"/>.
@@ -12,7 +12,7 @@ namespace DevQAToolkit.Editor
         /// <summary>
         /// Menu entry under Tools that ensures a <see cref="DevConsoleController"/> exists in the active scene.
         /// </summary>
-        [MenuItem("Tools/HaruChanZ64/Analysis/DevQAToolkit/Add DevConsoleController to Scene", false, 162)]
+        [MenuItem("Tools/Haru/Analysis/Diagnostics/Add DevConsoleController to Scene", false, 162)]
         public static void AddDevConsoleControllerFromToolsMenu()
         {
             EnsureDevConsoleControllerInScene();
@@ -23,7 +23,7 @@ namespace DevQAToolkit.Editor
         /// and aligns it under the selected parent if newly created or moved.
         /// </summary>
         /// <param name="menuCommand">Unity menu command providing the optional parent <see cref="GameObject"/> context.</param>
-        [MenuItem("GameObject/DevQAToolkit/DevConsoleController", false, 10)]
+        [MenuItem("GameObject/Haru/Diagnostics/DevConsoleController", false, 10)]
         public static void AddDevConsoleControllerFromGameObjectMenu(MenuCommand menuCommand)
         {
             var controller = EnsureDevConsoleControllerInScene();
@@ -45,7 +45,7 @@ namespace DevQAToolkit.Editor
             {
                 Selection.activeGameObject = existing.gameObject;
                 EditorGUIUtility.PingObject(existing.gameObject);
-                Debug.Log("[DevQAToolkit] A DevConsoleController already exists in the scene. Selected existing instance.", existing);
+                Debug.Log("[Haru.Diagnostics] A DevConsoleController already exists in the scene. Selected existing instance.", existing);
                 return existing;
             }
 

@@ -1,6 +1,6 @@
-using DevQAToolkit.Console;
+using Haru.Diagnostics.Console;
 
-namespace DevQAToolkit.Commands
+namespace Haru.Diagnostics.Commands
 {
     /// <summary>
     /// Built-in provider registering the <c>clear</c> command, which empties the active <see cref="DevConsoleController"/> output buffer.

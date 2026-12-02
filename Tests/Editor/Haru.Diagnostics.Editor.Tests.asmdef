@@ -1,11 +1,11 @@
 {
-  "name": "DevQAToolkit.Editor.Tests",
-  "rootNamespace": "DevQAToolkit.Tests",
+  "name": "Haru.Diagnostics.Editor.Tests",
+  "rootNamespace": "Haru.Diagnostics.Tests",
   "references": [
     "UnityEngine.TestRunner",
     "UnityEditor.TestRunner",
-    "DevQAToolkit.Runtime",
-    "DevQAToolkit.Editor"
+    "Haru.Diagnostics.Runtime",
+    "Haru.Diagnostics.Editor"
   ],
   "includePlatforms": [
     "Editor"

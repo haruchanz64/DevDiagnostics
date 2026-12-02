@@ -1,10 +1,10 @@
 using System;
 using System.Collections.Generic;
-using DevQAToolkit.BugReporting;
-using DevQAToolkit.Commands;
+using Haru.Diagnostics.BugReporting;
+using Haru.Diagnostics.Commands;
 using UnityEngine;
 
-namespace DevQAToolkit.Console
+namespace Haru.Diagnostics.Console
 {
     /// <summary>
     /// Persistent singleton <see cref="MonoBehaviour"/> that hosts the zero-prefab in-game IMGUI debug console,
@@ -223,7 +223,7 @@ namespace DevQAToolkit.Console
             if (Instance != null)
                 return Instance;
 
-            var go = new GameObject("[DevQAToolkit.DevConsole]");
+            var go = new GameObject("[Haru.Diagnostics.DevConsole]");
             DontDestroyOnLoad(go);
             return go.AddComponent<DevConsoleController>();
 #else
@@ -585,7 +585,7 @@ namespace DevQAToolkit.Console
             _registry = new DebugCommandRegistry();
             _registry.DiscoverFromAssemblies(
                 AppDomain.CurrentDomain.GetAssemblies(),
-                warning => Debug.LogWarning($"[DevQAToolkit] {warning}"));
+                warning => Debug.LogWarning($"[Haru.Diagnostics] {warning}"));
 
             foreach (var command in preRegistered)
             {

@@ -1,7 +1,7 @@
 using System.Collections.Generic;
-using DevQAToolkit.Console;
+using Haru.Diagnostics.Console;
 
-namespace DevQAToolkit.Commands
+namespace Haru.Diagnostics.Commands
 {
     /// <summary>
     /// Built-in provider registering the <c>help</c> command, which prints all registered commands to the active <see cref="DevConsoleController"/>.

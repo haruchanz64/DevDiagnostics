@@ -2,16 +2,16 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
-using DevQAToolkit.BugReporting;
-using DevQAToolkit.Commands;
-using DevQAToolkit.Console;
+using Haru.Diagnostics.BugReporting;
+using Haru.Diagnostics.Commands;
+using Haru.Diagnostics.Console;
 using UnityEditor;
 using UnityEditor.Build;
 using UnityEditor.UIElements;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace DevQAToolkit.Editor.UI
+namespace Haru.Diagnostics.Editor.UI
 {
     /// <summary>
     /// Unified Unity 6 UI Toolkit Editor Workbench combining:
@@ -86,16 +86,16 @@ namespace DevQAToolkit.Editor.UI
         private BugReporterConfig _selectedConfig;
 
         /// <summary>
-        /// Opens or focuses the DevQAToolkit Editor Workbench window.
+        /// Opens or focuses the Haru.Diagnostics Editor Workbench window.
         /// </summary>
-        [MenuItem("Tools/HaruChanZ64/Analysis/DevQAToolkit/DevQA Workbench", false, 160)]
+        [MenuItem("Tools/Haru/Analysis/Diagnostics/DevQA Workbench", false, 160)]
         public static void ShowWindow()
         {
             ShowWindow(0);
         }
 
         /// <summary>
-        /// Opens or focuses the DevQAToolkit Editor Workbench on a specific tab index (0 = Console, 1 = Bug Viewer, 2 = Settings).
+        /// Opens or focuses the Haru.Diagnostics Editor Workbench on a specific tab index (0 = Console, 1 = Bug Viewer, 2 = Settings).
         /// </summary>
         public static void ShowWindow(int initialTab)
         {
@@ -115,7 +115,7 @@ namespace DevQAToolkit.Editor.UI
         /// <summary>
         /// Ensures the effective local bug reports folder exists and reveals it in the OS file browser.
         /// </summary>
-        [MenuItem("Tools/HaruChanZ64/Analysis/DevQAToolkit/Open Local Bug Reports Folder", false, 161)]
+        [MenuItem("Tools/Haru/Analysis/Diagnostics/Open Local Bug Reports Folder", false, 161)]
         public static void OpenLocalReportsFolder()
         {
             string dir = ResolveEffectiveReportsDirectory(FindDefaultConfig());
@@ -156,7 +156,7 @@ namespace DevQAToolkit.Editor.UI
             _bodyHost.AddToClassList("dqa-body-host");
             rootVisualElement.Add(_bodyHost);
 
-            _statusLabel = new Label("DevQAToolkit ready.");
+            _statusLabel = new Label("Haru.Diagnostics ready.");
             _statusLabel.AddToClassList("dqa-status");
             rootVisualElement.Add(_statusLabel);
 
@@ -171,7 +171,7 @@ namespace DevQAToolkit.Editor.UI
             var left = new VisualElement();
             left.AddToClassList("dqa-header-left");
 
-            var title = new Label("DevQAToolkit — Debug Console & QA Workbench");
+            var title = new Label("Haru.Diagnostics — Debug Console & QA Workbench");
             title.AddToClassList("dqa-title");
             left.Add(title);
 
@@ -1307,7 +1307,7 @@ namespace DevQAToolkit.Editor.UI
             else
             {
                 scroll.Add(new HelpBox(
-                    "No BugReporterConfig asset found. DevQAToolkit works zero-config with defaults (F9 = Bug Reporter, BackQuote = Console), or click 'Create Resources/BugReporterConfig' to customize hotkeys, buffer sizes, and remote transports.",
+                    "No BugReporterConfig asset found. Haru.Diagnostics works zero-config with defaults (F9 = Bug Reporter, BackQuote = Console), or click 'Create Resources/BugReporterConfig' to customize hotkeys, buffer sizes, and remote transports.",
                     HelpBoxMessageType.Info));
             }
         }
@@ -1546,7 +1546,7 @@ namespace DevQAToolkit.Editor.UI
 
         private static void AttachStyles(VisualElement target)
         {
-            const string pkgPath = "Packages/com.haruchanz64.devqa-toolkit/Editor/UI/DevQAWorkbenchStyles.uss";
+            const string pkgPath = "Packages/com.haruchanz64.diagnostics/Editor/UI/DevQAWorkbenchStyles.uss";
             var sheet = AssetDatabase.LoadAssetAtPath<StyleSheet>(pkgPath);
             if (sheet == null)
             {

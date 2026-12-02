@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace DevQAToolkit.Console
+namespace Haru.Diagnostics.Console
 {
     /// <summary>
     /// Bounded command input history supporting Up/Down navigation and consecutive duplicate suppression.

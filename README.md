@@ -1,4 +1,4 @@
-# DevQAToolkit
+# Haru.Diagnostics
 
 Unity developer QA suite combining an always-active In-Game Bug Reporter & Repro Capture system with a release-stripped Debug Command Console and a UI Toolkit Editor Workbench.
 
@@ -6,8 +6,8 @@ Unity developer QA suite combining an always-active In-Game Bug Reporter & Repro
 
 - **Zero hard dependencies:** Core runtime compiles with zero external packages. `com.unity.inputsystem` is strictly optional and auto-wired via `versionDefines` (`DEVQA_INPUT_SYSTEM`), with Legacy Input Manager fallback and custom input hooks (`DevQAInputHooks`).
 - **Release-build command stripping:**
-  - `DevQAToolkit.BugReporting` is active in **all builds** (Editor, Development, and Release).
-  - `DevQAToolkit.Commands` and `DevQAToolkit.Console` keep all public APIs (`[DebugCommand]`, `IDebugCommandProvider`, `DevConsoleController.RegisterCommand`, etc.) compiling cleanly in every build, while runtime command discovery, execution, and console IMGUI rendering are guarded by `UNITY_EDITOR || DEVELOPMENT_BUILD || DEVQA_ALLOW_COMMANDS_IN_RELEASE`.
+  - `Haru.Diagnostics.BugReporting` is active in **all builds** (Editor, Development, and Release).
+  - `Haru.Diagnostics.Commands` and `Haru.Diagnostics.Console` keep all public APIs (`[DebugCommand]`, `IDebugCommandProvider`, `DevConsoleController.RegisterCommand`, etc.) compiling cleanly in every build, while runtime command discovery, execution, and console IMGUI rendering are guarded by `UNITY_EDITOR || DEVELOPMENT_BUILD || DEVQA_ALLOW_COMMANDS_IN_RELEASE`.
 - **Console ↔ Bug Reporter cross-integration:**
   - Built-in `bugreport` console command (`bugreport`, `bugreport "Title" "Description"`, or `bugreport --submit "Title" ["Description"]`).
   - Automatic attachment of debug console command history and output lines (`console_history.txt` & `console_history.json`) inside exported `.zip` bug bundles.
@@ -25,33 +25,33 @@ Unity developer QA suite combining an always-active In-Game Bug Reporter & Repro
 
 ## Installation
 
-Add `DevQAToolkit` to `Packages/manifest.json`:
+Add `Haru.Diagnostics` to `Packages/manifest.json`:
 
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.devqa-toolkit": "file:../Plugins/DevQAToolkit"
+    "com.haruchanz64.diagnostics": "file:../Plugins/Haru.Diagnostics"
   }
 }
 ```
 
 ## Quick Start
 
-1. Open **Tools > HaruChanZ64 > Analysis > DevQAToolkit > DevQA Workbench**.
+1. Open **Tools > Haru > Analysis > Diagnostics > DevQA Workbench**.
 2. Enter Play Mode:
    - Press **`** (`BackQuote`) to open the in-game Debug Console (Editor & Development builds). Try `help`, `clear`, or `bugreport "Test issue"`.
    - Press **F9** to open the in-game Bug Reporter overlay (all builds).
-3. *(Optional)* Create `Assets/Resources/BugReporterConfig.asset` via the **Settings & Build Status** tab (or **Assets > Create > DevQAToolkit > Bug Reporter Config**) to customize hotkeys, ring-buffer capacities, local output directory, or Webhook/GitHub/Trello transports.
-4. *(Optional)* Add a scene-configured controller via **Tools > HaruChanZ64 > Analysis > DevQAToolkit > Add DevConsoleController to Scene** or **GameObject > DevQAToolkit > DevConsoleController**.
+3. *(Optional)* Create `Assets/Resources/BugReporterConfig.asset` via the **Settings & Build Status** tab (or **Assets > Create > Diagnostics > Bug Reporter Config**) to customize hotkeys, ring-buffer capacities, local output directory, or Webhook/GitHub/Trello transports.
+4. *(Optional)* Add a scene-configured controller via **Tools > Haru > Analysis > Diagnostics > Add DevConsoleController to Scene** or **GameObject > Diagnostics > DevConsoleController**.
 
 ## Assemblies & Namespaces
 
 | Assembly | Root Namespace | Notes |
 | :--- | :--- | :--- |
-| `DevQAToolkit.Runtime` | `DevQAToolkit` | Zero external references; contains `DevQAToolkit.BugReporting`, `DevQAToolkit.Commands`, and `DevQAToolkit.Console`. |
-| `DevQAToolkit.InputSystem` | `DevQAToolkit.InputSystemBridge` | Auto-compiled only when `com.unity.inputsystem >= 1.0.0` is installed (`DEVQA_INPUT_SYSTEM`). |
-| `DevQAToolkit.Editor` | `DevQAToolkit.Editor` | Unified UI Toolkit Workbench (`DevQAWorkbenchWindow`), `BugReporterConfigEditor`, and `DevConsoleSceneUtility`. |
-| `DevQAToolkit.Editor.Tests` | `DevQAToolkit.Tests` | EditMode NUnit test suite covering ring buffers, `.zip` round-trips, tokenizer/history, typed commands, `bugreport` command, and Editor utilities. |
+| `Haru.Diagnostics.Runtime` | `Haru.Diagnostics` | Zero external references; contains `Haru.Diagnostics.BugReporting`, `Haru.Diagnostics.Commands`, and `Haru.Diagnostics.Console`. |
+| `Haru.Diagnostics.InputSystem` | `Haru.Diagnostics.InputSystemBridge` | Auto-compiled only when `com.unity.inputsystem >= 1.0.0` is installed (`DEVQA_INPUT_SYSTEM`). |
+| `Haru.Diagnostics.Editor` | `Haru.Diagnostics.Editor` | Unified UI Toolkit Workbench (`DevQAWorkbenchWindow`), `BugReporterConfigEditor`, and `DevConsoleSceneUtility`. |
+| `Haru.Diagnostics.Editor.Tests` | `Haru.Diagnostics.Tests` | EditMode NUnit test suite covering ring buffers, `.zip` round-trips, tokenizer/history, typed commands, `bugreport` command, and Editor utilities. |
 
 ## Code Examples
 
@@ -59,7 +59,7 @@ Add `DevQAToolkit` to `Packages/manifest.json`:
 
 ```csharp
 using System.Collections.Generic;
-using DevQAToolkit.BugReporting;
+using Haru.Diagnostics.BugReporting;
 using UnityEngine;
 
 public sealed class PlayerContextProvider : MonoBehaviour, IBugContextProvider
@@ -79,8 +79,8 @@ public sealed class PlayerContextProvider : MonoBehaviour, IBugContextProvider
 ### Static `[DebugCommand]` with Typed Arguments
 
 ```csharp
-using DevQAToolkit.Commands;
-using DevQAToolkit.Console;
+using Haru.Diagnostics.Commands;
+using Haru.Diagnostics.Console;
 using UnityEngine;
 
 public static class GameplayCheats

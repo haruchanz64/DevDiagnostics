@@ -1,8 +1,12 @@
 {
-  "name": "DevQAToolkit.Runtime",
-  "rootNamespace": "DevQAToolkit",
-  "references": [],
-  "includePlatforms": [],
+  "name": "Haru.Diagnostics.Editor",
+  "rootNamespace": "Haru.Diagnostics.Editor",
+  "references": [
+    "Haru.Diagnostics.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
   "excludePlatforms": [],
   "allowUnsafeCode": false,
   "overrideReferences": false,

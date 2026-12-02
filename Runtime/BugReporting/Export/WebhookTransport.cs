@@ -4,7 +4,7 @@ using System.Collections.Generic;
 using System.Text;
 using UnityEngine.Networking;
 
-namespace DevQAToolkit.BugReporting
+namespace Haru.Diagnostics.BugReporting
 {
     /// <summary>
     /// <see cref="IBugReportTransport"/> that posts bug reports to a Discord webhook or generic multipart/JSON

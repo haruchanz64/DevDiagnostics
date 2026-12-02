@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace DevQAToolkit.BugReporting
+namespace Haru.Diagnostics.BugReporting
 {
     /// <summary>
     /// Severity level assigned to a captured bug report.

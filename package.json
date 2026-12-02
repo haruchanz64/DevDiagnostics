@@ -1,8 +1,8 @@
 {
-  "name": "com.haruchanz64.devqa-toolkit",
+  "name": "com.haruchanz64.diagnostics",
   "version": "1.0.0",
-  "displayName": "DevQAToolkit",
-  "description": "Unified Unity in-game QA bug reporter, repro capture, and developer debug command console with zero hard dependencies, release-build command stripping, portable .zip bundles, and a UI Toolkit Editor Workbench.",
+  "displayName": "Haru Diagnostics",
+  "description": "In-game Unity bug reporter, repro capture, and developer command console with automatic release-build command stripping, .zip bundles, and a UI Toolkit editor window.",
   "unity": "6000.0",
   "license": "MIT",
   "keywords": [
@@ -22,8 +22,8 @@
   },
   "samples": [
     {
-      "displayName": "Basic Integration",
-      "description": "Combined example of IBugContextProvider, IDebugCommandProvider, [DebugCommand] attributes, and runtime setup.",
+      "displayName": "Haru Diagnostics",
+      "description": "In-game Unity bug reporter, repro capture, and developer command console with automatic release-build command stripping, .zip bundles, and a UI Toolkit editor window.",
       "path": "Samples~/BasicIntegration"
     }
   ]

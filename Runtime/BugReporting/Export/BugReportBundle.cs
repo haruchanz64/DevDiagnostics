@@ -5,7 +5,7 @@ using System.IO.Compression;
 using System.Text;
 using UnityEngine;
 
-namespace DevQAToolkit.BugReporting
+namespace Haru.Diagnostics.BugReporting
 {
     /// <summary>
     /// Packs and unpacks <see cref="BugReportData"/> into a portable, zero-dependency <c>.zip</c> bundle

@@ -1,8 +1,8 @@
-using DevQAToolkit.Commands;
-using DevQAToolkit.Console;
+using Haru.Diagnostics.Commands;
+using Haru.Diagnostics.Console;
 using NUnit.Framework;
 
-namespace DevQAToolkit.Tests
+namespace Haru.Diagnostics.Tests
 {
     public sealed class BugReportCommandTests
     {

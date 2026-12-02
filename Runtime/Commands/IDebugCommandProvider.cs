@@ -1,4 +1,4 @@
-namespace DevQAToolkit.Commands
+namespace Haru.Diagnostics.Commands
 {
     /// <summary>
     /// Supplies a <see cref="DebugCommandBase"/> definition for automatic reflection discovery.

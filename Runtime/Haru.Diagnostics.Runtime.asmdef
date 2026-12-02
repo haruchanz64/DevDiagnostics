@@ -1,19 +1,14 @@
 {
-  "name": "DevQAToolkit.InputSystem",
-  "rootNamespace": "DevQAToolkit.InputSystemBridge",
-  "references": [
-    "DevQAToolkit.Runtime",
-    "Unity.InputSystem"
-  ],
+  "name": "Haru.Diagnostics.Runtime",
+  "rootNamespace": "Haru.Diagnostics",
+  "references": [],
   "includePlatforms": [],
   "excludePlatforms": [],
   "allowUnsafeCode": false,
   "overrideReferences": false,
   "precompiledReferences": [],
   "autoReferenced": true,
-  "defineConstraints": [
-    "DEVQA_INPUT_SYSTEM"
-  ],
+  "defineConstraints": [],
   "versionDefines": [
     {
       "name": "com.unity.inputsystem",

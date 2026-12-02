@@ -1,10 +1,10 @@
 using System;
-using DevQAToolkit.Commands;
-using DevQAToolkit.Console;
+using Haru.Diagnostics.Commands;
+using Haru.Diagnostics.Console;
 using NUnit.Framework;
 using UnityEngine;
 
-namespace DevQAToolkit.Tests
+namespace Haru.Diagnostics.Tests
 {
     public sealed class DebugCommandRegistryTests
     {

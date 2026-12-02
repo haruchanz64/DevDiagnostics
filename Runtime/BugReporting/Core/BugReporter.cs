@@ -1,13 +1,13 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
-using DevQAToolkit.Console;
+using Haru.Diagnostics.Console;
 using UnityEngine;
 
-namespace DevQAToolkit.BugReporting
+namespace Haru.Diagnostics.BugReporting
 {
     /// <summary>
-    /// Central runtime facade for the DevQAToolkit In-Game Bug Reporter and Repro Capture system.
+    /// Central runtime facade for the Haru.Diagnostics In-Game Bug Reporter and Repro Capture system.
     /// Always active in Editor, Development, and Release builds.
     /// Call <see cref="Open"/> from any UI button or the <c>bugreport</c> debug console command,
     /// or press the configured hotkey (default <see cref="KeyCode.F9"/>).
@@ -93,7 +93,7 @@ namespace DevQAToolkit.BugReporting
             if (_instance != null)
                 return _instance;
 
-            var go = new GameObject("[DevQAToolkit.BugReporter]");
+            var go = new GameObject("[Haru.Diagnostics.BugReporter]");
             DontDestroyOnLoad(go);
             _instance = go.AddComponent<BugReporter>();
             _instance.Setup(config);
@@ -296,7 +296,7 @@ namespace DevQAToolkit.BugReporting
             }
             catch (Exception ex)
             {
-                Debug.LogWarning($"[DevQAToolkit] Screenshot capture failed: {ex.Message}");
+                Debug.LogWarning($"[Haru.Diagnostics] Screenshot capture failed: {ex.Message}");
             }
 
             if (_config.pauseGameWhileOpen)
@@ -350,7 +350,7 @@ namespace DevQAToolkit.BugReporting
             }
             catch (Exception ex)
             {
-                Debug.LogWarning($"[DevQAToolkit] Screenshot capture failed during quick submit: {ex.Message}");
+                Debug.LogWarning($"[Haru.Diagnostics] Screenshot capture failed during quick submit: {ex.Message}");
             }
             finally
             {
@@ -525,7 +525,7 @@ namespace DevQAToolkit.BugReporting
                 }
                 catch (Exception ex)
                 {
-                    Debug.LogWarning($"[DevQAToolkit] Context provider '{provider.GetType().Name}' threw: {ex.Message}");
+                    Debug.LogWarning($"[Haru.Diagnostics] Context provider '{provider.GetType().Name}' threw: {ex.Message}");
                 }
             }
             return sections;

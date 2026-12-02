@@ -1,13 +1,13 @@
 using System.Collections.Generic;
-using DevQAToolkit.BugReporting;
-using DevQAToolkit.Commands;
-using DevQAToolkit.Console;
+using Haru.Diagnostics.BugReporting;
+using Haru.Diagnostics.Commands;
+using Haru.Diagnostics.Console;
 using UnityEngine;
 
-namespace DevQAToolkit.Samples
+namespace Haru.Diagnostics.Samples
 {
     /// <summary>
-    /// Combined DevQAToolkit sample demonstrating:
+    /// Combined Haru.Diagnostics sample demonstrating:
     /// <list type="bullet">
     /// <item>Attaching custom gameplay diagnostics via <see cref="IBugContextProvider"/>.</item>
     /// <item>Registering runtime commands via <see cref="DevConsoleController.RegisterCommand"/>.</item>

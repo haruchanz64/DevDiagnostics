@@ -1,5 +1,5 @@
-using DevQAToolkit.BugReporting;
-using DevQAToolkit.Console;
+using Haru.Diagnostics.BugReporting;
+using Haru.Diagnostics.Console;
 using UnityEngine;
 #if ENABLE_INPUT_SYSTEM
 using UnityEngine.InputSystem;
@@ -7,7 +7,7 @@ using UnityEngine.InputSystem.Controls;
 using UnityEngine.InputSystem.LowLevel;
 #endif
 
-namespace DevQAToolkit.InputSystemBridge
+namespace Haru.Diagnostics.InputSystemBridge
 {
     /// <summary>
     /// Automatically compiled only when <c>com.unity.inputsystem</c> is installed (<c>DEVQA_INPUT_SYSTEM</c>).
@@ -34,7 +34,7 @@ namespace DevQAToolkit.InputSystemBridge
             if (_instance != null)
                 return;
 
-            var go = new GameObject("[DevQAToolkit.InputSystemBridge]");
+            var go = new GameObject("[Haru.Diagnostics.InputSystemBridge]");
             DontDestroyOnLoad(go);
             _instance = go.AddComponent<NewInputSystemBridge>();
 #endif

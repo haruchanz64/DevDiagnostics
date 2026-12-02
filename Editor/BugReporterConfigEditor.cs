@@ -1,10 +1,10 @@
 using System.IO;
-using DevQAToolkit.BugReporting;
-using DevQAToolkit.Editor.UI;
+using Haru.Diagnostics.BugReporting;
+using Haru.Diagnostics.Editor.UI;
 using UnityEditor;
 using UnityEngine;
 
-namespace DevQAToolkit.Editor
+namespace Haru.Diagnostics.Editor
 {
     /// <summary>
     /// Custom Inspector for <see cref="BugReporterConfig"/> that adds quick-action buttons

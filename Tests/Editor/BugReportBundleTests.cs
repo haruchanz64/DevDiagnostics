@@ -1,10 +1,10 @@
 using System.Collections.Generic;
 using System.IO;
 using System.IO.Compression;
-using DevQAToolkit.BugReporting;
+using Haru.Diagnostics.BugReporting;
 using NUnit.Framework;
 
-namespace DevQAToolkit.Tests
+namespace Haru.Diagnostics.Tests
 {
     public sealed class BugReportBundleTests
     {

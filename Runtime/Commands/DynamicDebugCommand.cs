@@ -1,6 +1,6 @@
 using System;
 
-namespace DevQAToolkit.Commands
+namespace Haru.Diagnostics.Commands
 {
     /// <summary>
     /// Debug command that forwards tokenized arguments as a raw <see cref="string"/> array.

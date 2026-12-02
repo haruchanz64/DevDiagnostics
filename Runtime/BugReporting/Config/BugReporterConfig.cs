@@ -2,14 +2,14 @@ using System;
 using System.IO;
 using UnityEngine;
 
-namespace DevQAToolkit.BugReporting
+namespace Haru.Diagnostics.BugReporting
 {
     /// <summary>
-    /// Configuration asset controlling DevQAToolkit bug reporter bootstrap behavior, hotkeys,
+    /// Configuration asset controlling Haru.Diagnostics bug reporter bootstrap behavior, hotkeys,
     /// capture ring-buffer capacities, local zip export, and remote transport settings.
     /// Place an asset named <c>BugReporterConfig</c> inside any <c>Resources/</c> folder for automatic loading on play.
     /// </summary>
-    [CreateAssetMenu(fileName = "BugReporterConfig", menuName = "DevQAToolkit/Bug Reporter Config")]
+    [CreateAssetMenu(fileName = "BugReporterConfig", menuName = "Haru/Diagnostics/Bug Reporter Config")]
     public sealed class BugReporterConfig : ScriptableObject
     {
         /// <summary>When <c>true</c>, <see cref="BugReporter"/> initializes automatically after scene load.</summary>

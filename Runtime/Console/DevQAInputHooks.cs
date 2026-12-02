@@ -1,10 +1,10 @@
 using System;
 using UnityEngine;
 
-namespace DevQAToolkit.Console
+namespace Haru.Diagnostics.Console
 {
     /// <summary>
-    /// Decoupled runtime input bridge hooks allowing optional input backends (such as <c>DevQAToolkit.InputSystem</c>
+    /// Decoupled runtime input bridge hooks allowing optional input backends (such as <c>Haru.Diagnostics.InputSystem</c>
     /// or custom game input wrappers) to drive the Bug Reporter and Debug Console without requiring a hard
     /// assembly dependency on <c>Unity.InputSystem</c>.
     /// </summary>

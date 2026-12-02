@@ -1,10 +1,10 @@
-using DevQAToolkit.Console;
-using DevQAToolkit.Editor;
+using Haru.Diagnostics.Console;
+using Haru.Diagnostics.Editor;
 using NUnit.Framework;
 using UnityEditor.SceneManagement;
 using UnityEngine;
 
-namespace DevQAToolkit.Tests
+namespace Haru.Diagnostics.Tests
 {
     public sealed class DevConsoleEditorTests
     {

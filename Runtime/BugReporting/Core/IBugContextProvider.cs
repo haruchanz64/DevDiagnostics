@@ -1,6 +1,6 @@
 using System.Collections.Generic;
 
-namespace DevQAToolkit.BugReporting
+namespace Haru.Diagnostics.BugReporting
 {
     /// <summary>
     /// Extension contract for attaching game-specific key-value diagnostics (such as player health,
