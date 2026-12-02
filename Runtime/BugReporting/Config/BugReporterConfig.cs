@@ -9,7 +9,7 @@ namespace Haru.Diagnostics.BugReporting
     /// capture ring-buffer capacities, local zip export, and remote transport settings.
     /// Place an asset named <c>BugReporterConfig</c> inside any <c>Resources/</c> folder for automatic loading on play.
     /// </summary>
-    [CreateAssetMenu(fileName = "BugReporterConfig", menuName = "Haru/Diagnostics/Bug Reporter Config")]
+    [CreateAssetMenu(fileName = "BugReporterConfig", menuName = "Diagnostics/Bug Reporter Config")]
     public sealed class BugReporterConfig : ScriptableObject
     {
         /// <summary>When <c>true</c>, <see cref="BugReporter"/> initializes automatically after scene load.</summary>

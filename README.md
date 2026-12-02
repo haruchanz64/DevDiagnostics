@@ -37,12 +37,12 @@ Add `Haru.Diagnostics` to `Packages/manifest.json`:
 
 ## Quick Start
 
-1. Open **Tools > Haru > Analysis > Diagnostics > DevQA Workbench**.
+1. Open **Tools > Diagnostics > DevQA Workbench**.
 2. Enter Play Mode:
    - Press **`** (`BackQuote`) to open the in-game Debug Console (Editor & Development builds). Try `help`, `clear`, or `bugreport "Test issue"`.
    - Press **F9** to open the in-game Bug Reporter overlay (all builds).
 3. *(Optional)* Create `Assets/Resources/BugReporterConfig.asset` via the **Settings & Build Status** tab (or **Assets > Create > Diagnostics > Bug Reporter Config**) to customize hotkeys, ring-buffer capacities, local output directory, or Webhook/GitHub/Trello transports.
-4. *(Optional)* Add a scene-configured controller via **Tools > Haru > Analysis > Diagnostics > Add DevConsoleController to Scene** or **GameObject > Diagnostics > DevConsoleController**.
+4. *(Optional)* Add a scene-configured controller via **Tools > Diagnostics > Add DevConsoleController to Scene** or **GameObject > Diagnostics > DevConsoleController**.
 
 ## Assemblies & Namespaces
 
