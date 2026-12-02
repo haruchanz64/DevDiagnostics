@@ -1,6 +1,6 @@
 # DevQAToolkit
 
-Unity 6 developer QA suite combining an always-active In-Game Bug Reporter & Repro Capture system with a release-stripped Debug Command Console and a UI Toolkit Editor Workbench.
+Unity developer QA suite combining an always-active In-Game Bug Reporter & Repro Capture system with a release-stripped Debug Command Console and a UI Toolkit Editor Workbench.
 
 ## Highlights
 
@@ -12,7 +12,7 @@ Unity 6 developer QA suite combining an always-active In-Game Bug Reporter & Rep
   - Built-in `bugreport` console command (`bugreport`, `bugreport "Title" "Description"`, or `bugreport --submit "Title" ["Description"]`).
   - Automatic attachment of debug console command history and output lines (`console_history.txt` & `console_history.json`) inside exported `.zip` bug bundles.
   - Zero-prefab IMGUI runtime overlays coordinated so opening the Bug Reporter automatically hides the console before capturing a clean end-of-frame PNG screenshot.
-- **Unified Unity 6 UI Toolkit Workbench (`DevQAWorkbenchWindow`):**
+- **Unified UI Toolkit Workbench (`DevQAWorkbenchWindow`):**
   - **Debug Console tab:** Live Play/Edit mode badge, Enter-to-run, Tab autocomplete, Up/Down history, clickable suggestion chips, searchable command catalog, and live output log.
   - **Bug Report Viewer tab:** Inspect `.zip` bundles with screenshot preview, performance KPIs, device/build info, custom context, searchable/filterable logs, input timeline, scene snapshot, and attached console history.
   - **Settings & Build Status tab:** Inline `BugReporterConfig` inspector, quick asset creation, and live build-stripping + input backend status badges.

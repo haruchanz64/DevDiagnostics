@@ -2,7 +2,7 @@
   "name": "com.haruchanz64.devqa-toolkit",
   "version": "1.0.0",
   "displayName": "DevQAToolkit",
-  "description": "Unified Unity 6 in-game QA bug reporter, repro capture, and developer debug command console with zero hard dependencies, release-build command stripping, portable .zip bundles, and a UI Toolkit Editor Workbench.",
+  "description": "Unified Unity in-game QA bug reporter, repro capture, and developer debug command console with zero hard dependencies, release-build command stripping, portable .zip bundles, and a UI Toolkit Editor Workbench.",
   "unity": "6000.0",
   "license": "MIT",
   "keywords": [
