@@ -3,7 +3,7 @@ using System.Collections;
 using System.Text;
 using UnityEngine.Networking;
 
-namespace Haru.Diagnostics.BugReporting
+namespace Diagnostics.BugReporting
 {
     /// <summary>
     /// <see cref="IBugReportTransport"/> that opens a GitHub issue with the Markdown summary and severity/bug labels

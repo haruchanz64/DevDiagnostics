@@ -3,7 +3,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.Networking;
 
-namespace Haru.Diagnostics.BugReporting
+namespace Diagnostics.BugReporting
 {
     /// <summary>
     /// <see cref="IBugReportTransport"/> that creates a Trello card containing the Markdown bug summary

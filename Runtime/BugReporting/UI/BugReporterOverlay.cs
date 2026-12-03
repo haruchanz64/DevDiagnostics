@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Text;
 using UnityEngine;
 
-namespace Haru.Diagnostics.BugReporting
+namespace Diagnostics.BugReporting
 {
     /// <summary>
     /// Self-contained zero-prefab runtime IMGUI overlay for submitting bug reports
@@ -107,7 +107,7 @@ namespace Haru.Diagnostics.BugReporting
             GUI.DrawTexture(new Rect(0f, 0f, Screen.width, Screen.height), Texture2D.whiteTexture);
             GUI.color = prev;
 
-            _windowRect = GUILayout.Window(948271, _windowRect, DrawWindow, "Haru.Diagnostics — In-Game Bug Reporter");
+            _windowRect = GUILayout.Window(948271, _windowRect, DrawWindow, "Diagnostics — In-Game Bug Reporter");
         }
 
         /// <summary>

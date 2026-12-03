@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Haru.Diagnostics.BugReporting
+namespace Diagnostics.BugReporting
 {
     /// <summary>
     /// Thread-safe listener for <see cref="Application.logMessageReceivedThreaded"/> that stores recent

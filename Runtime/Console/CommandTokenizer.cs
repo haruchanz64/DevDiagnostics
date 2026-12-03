@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace Haru.Diagnostics.Console
+namespace Diagnostics.Console
 {
     /// <summary>
     /// Splits console input lines into tokens while respecting single/double quotes and backslash escapes.

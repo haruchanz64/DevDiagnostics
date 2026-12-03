@@ -1,8 +1,8 @@
 {
-  "name": "Haru.Diagnostics.InputSystem",
-  "rootNamespace": "Haru.Diagnostics.InputSystemBridge",
+  "name": "Diagnostics.InputSystem",
+  "rootNamespace": "Diagnostics.InputSystemBridge",
   "references": [
-    "Haru.Diagnostics.Runtime",
+    "Diagnostics.Runtime",
     "Unity.InputSystem"
   ],
   "includePlatforms": [],

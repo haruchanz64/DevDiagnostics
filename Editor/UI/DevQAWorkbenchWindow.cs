@@ -2,16 +2,16 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
-using Haru.Diagnostics.BugReporting;
-using Haru.Diagnostics.Commands;
-using Haru.Diagnostics.Console;
+using Diagnostics.BugReporting;
+using Diagnostics.Commands;
+using Diagnostics.Console;
 using UnityEditor;
 using UnityEditor.Build;
 using UnityEditor.UIElements;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace Haru.Diagnostics.Editor.UI
+namespace Diagnostics.Editor.UI
 {
     /// <summary>
     /// Unified Unity 6 UI Toolkit Editor Workbench combining:
@@ -86,7 +86,7 @@ namespace Haru.Diagnostics.Editor.UI
         private BugReporterConfig _selectedConfig;
 
         /// <summary>
-        /// Opens or focuses the Haru.Diagnostics Editor Workbench window.
+        /// Opens or focuses the Diagnostics Editor Workbench window.
         /// </summary>
         [MenuItem("Tools/Diagnostics/DevQA Workbench", false, 160)]
         public static void ShowWindow()
@@ -95,7 +95,7 @@ namespace Haru.Diagnostics.Editor.UI
         }
 
         /// <summary>
-        /// Opens or focuses the Haru.Diagnostics Editor Workbench on a specific tab index (0 = Console, 1 = Bug Viewer, 2 = Settings).
+        /// Opens or focuses the Diagnostics Editor Workbench on a specific tab index (0 = Console, 1 = Bug Viewer, 2 = Settings).
         /// </summary>
         public static void ShowWindow(int initialTab)
         {
@@ -156,7 +156,7 @@ namespace Haru.Diagnostics.Editor.UI
             _bodyHost.AddToClassList("dqa-body-host");
             rootVisualElement.Add(_bodyHost);
 
-            _statusLabel = new Label("Haru.Diagnostics ready.");
+            _statusLabel = new Label("Diagnostics ready.");
             _statusLabel.AddToClassList("dqa-status");
             rootVisualElement.Add(_statusLabel);
 
@@ -171,7 +171,7 @@ namespace Haru.Diagnostics.Editor.UI
             var left = new VisualElement();
             left.AddToClassList("dqa-header-left");
 
-            var title = new Label("Haru.Diagnostics — Debug Console & QA Workbench");
+            var title = new Label("Diagnostics — Debug Console & QA Workbench");
             title.AddToClassList("dqa-title");
             left.Add(title);
 
@@ -1307,7 +1307,7 @@ namespace Haru.Diagnostics.Editor.UI
             else
             {
                 scroll.Add(new HelpBox(
-                    "No BugReporterConfig asset found. Haru.Diagnostics works zero-config with defaults (F9 = Bug Reporter, BackQuote = Console), or click 'Create Resources/BugReporterConfig' to customize hotkeys, buffer sizes, and remote transports.",
+                    "No BugReporterConfig asset found. Diagnostics works zero-config with defaults (F9 = Bug Reporter, BackQuote = Console), or click 'Create Resources/BugReporterConfig' to customize hotkeys, buffer sizes, and remote transports.",
                     HelpBoxMessageType.Info));
             }
         }

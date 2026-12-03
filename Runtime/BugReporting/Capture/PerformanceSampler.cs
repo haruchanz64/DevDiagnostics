@@ -3,7 +3,7 @@ using Unity.Profiling;
 using UnityEngine;
 using UnityEngine.Profiling;
 
-namespace Haru.Diagnostics.BugReporting
+namespace Diagnostics.BugReporting
 {
     /// <summary>
     /// Tracks a rolling window of unscaled frame times and per-frame GC allocations to produce

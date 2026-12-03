@@ -1,10 +1,10 @@
-using Haru.Diagnostics.Console;
-using Haru.Diagnostics.Editor;
+using Diagnostics.Console;
+using Diagnostics.Editor;
 using NUnit.Framework;
 using UnityEditor.SceneManagement;
 using UnityEngine;
 
-namespace Haru.Diagnostics.Tests
+namespace Diagnostics.Tests
 {
     public sealed class DevConsoleEditorTests
     {

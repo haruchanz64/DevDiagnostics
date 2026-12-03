@@ -2,7 +2,7 @@ using System.Text;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-namespace Haru.Diagnostics.BugReporting
+namespace Diagnostics.BugReporting
 {
     /// <summary>
     /// Collects a lightweight <see cref="SceneSnapshot"/> describing loaded Unity scenes, the main camera pose,

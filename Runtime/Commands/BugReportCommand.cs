@@ -1,10 +1,10 @@
 using System;
 using System.Collections.Generic;
-using Haru.Diagnostics.BugReporting;
-using Haru.Diagnostics.Console;
+using Diagnostics.BugReporting;
+using Diagnostics.Console;
 using UnityEngine;
 
-namespace Haru.Diagnostics.Commands
+namespace Diagnostics.Commands
 {
     /// <summary>
     /// Built-in provider registering the <c>bugreport</c> command, bridging the Debug Console and the In-Game Bug Reporter.
@@ -50,7 +50,7 @@ namespace Haru.Diagnostics.Commands
             }
             else
             {
-                Debug.Log($"[Haru.Diagnostics] 'bugreport' overlay is available in Play Mode. Use 'bugreport --submit \"Title\"' to save a local bundle in Edit Mode.");
+                Debug.Log($"[Diagnostics] 'bugreport' overlay is available in Play Mode. Use 'bugreport --submit \"Title\"' to save a local bundle in Edit Mode.");
             }
         }
 
@@ -87,7 +87,7 @@ namespace Haru.Diagnostics.Commands
                 };
 
                 string savedPath = BugReportBundle.SaveZipToFile(report, null);
-                Debug.Log($"[Haru.Diagnostics] Saved Edit Mode bug report bundle to: {savedPath}");
+                Debug.Log($"[Diagnostics] Saved Edit Mode bug report bundle to: {savedPath}");
             }
         }
 

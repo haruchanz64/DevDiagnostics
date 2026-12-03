@@ -1,11 +1,11 @@
 {
-  "name": "Haru.Diagnostics.Editor.Tests",
-  "rootNamespace": "Haru.Diagnostics.Tests",
+  "name": "Diagnostics.Editor.Tests",
+  "rootNamespace": "Diagnostics.Tests",
   "references": [
     "UnityEngine.TestRunner",
     "UnityEditor.TestRunner",
-    "Haru.Diagnostics.Runtime",
-    "Haru.Diagnostics.Editor"
+    "Diagnostics.Runtime",
+    "Diagnostics.Editor"
   ],
   "includePlatforms": [
     "Editor"

@@ -1,8 +1,8 @@
-using Haru.Diagnostics.Commands;
-using Haru.Diagnostics.Console;
+using Diagnostics.Commands;
+using Diagnostics.Console;
 using NUnit.Framework;
 
-namespace Haru.Diagnostics.Tests
+namespace Diagnostics.Tests
 {
     public sealed class BugReportCommandTests
     {

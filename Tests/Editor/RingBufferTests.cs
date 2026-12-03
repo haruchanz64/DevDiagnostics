@@ -1,8 +1,8 @@
 using System.Collections.Generic;
-using Haru.Diagnostics.BugReporting;
+using Diagnostics.BugReporting;
 using NUnit.Framework;
 
-namespace Haru.Diagnostics.Tests
+namespace Diagnostics.Tests
 {
     public sealed class RingBufferTests
     {

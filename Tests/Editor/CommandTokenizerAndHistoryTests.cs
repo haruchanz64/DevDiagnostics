@@ -1,7 +1,7 @@
-using Haru.Diagnostics.Console;
+using Diagnostics.Console;
 using NUnit.Framework;
 
-namespace Haru.Diagnostics.Tests
+namespace Diagnostics.Tests
 {
     public sealed class CommandTokenizerAndHistoryTests
     {

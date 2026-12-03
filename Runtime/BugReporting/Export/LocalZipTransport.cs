@@ -3,7 +3,7 @@ using System.Collections;
 using System.IO;
 using UnityEngine;
 
-namespace Haru.Diagnostics.BugReporting
+namespace Diagnostics.BugReporting
 {
     /// <summary>
     /// <see cref="IBugReportTransport"/> that writes the packaged <c>.zip</c> bug report bundle to a local filesystem directory.

@@ -1,7 +1,7 @@
 using System.Collections.Generic;
-using Haru.Diagnostics.Console;
+using Diagnostics.Console;
 
-namespace Haru.Diagnostics.Commands
+namespace Diagnostics.Commands
 {
     /// <summary>
     /// Built-in provider registering the <c>help</c> command, which prints all registered commands to the active <see cref="DevConsoleController"/>.

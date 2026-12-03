@@ -1,6 +1,6 @@
 using System;
 
-namespace Haru.Diagnostics.Commands
+namespace Diagnostics.Commands
 {
     /// <summary>
     /// Debug command that forwards tokenized arguments as a raw <see cref="string"/> array.

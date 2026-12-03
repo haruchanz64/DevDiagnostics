@@ -1,7 +1,7 @@
 using System;
 using System.Collections;
 
-namespace Haru.Diagnostics.BugReporting
+namespace Diagnostics.BugReporting
 {
     /// <summary>
     /// Immutable outcome reported by an <see cref="IBugReportTransport"/> after attempting to deliver a bug report.

@@ -1,8 +1,8 @@
-using Haru.Diagnostics.Console;
+using Diagnostics.Console;
 using UnityEditor;
 using UnityEngine;
 
-namespace Haru.Diagnostics.Editor
+namespace Diagnostics.Editor
 {
     /// <summary>
     /// Scene setup menu items and helpers for creating or selecting a <see cref="DevConsoleController"/>.
@@ -45,7 +45,7 @@ namespace Haru.Diagnostics.Editor
             {
                 Selection.activeGameObject = existing.gameObject;
                 EditorGUIUtility.PingObject(existing.gameObject);
-                Debug.Log("[Haru.Diagnostics] A DevConsoleController already exists in the scene. Selected existing instance.", existing);
+                Debug.Log("[Diagnostics] A DevConsoleController already exists in the scene. Selected existing instance.", existing);
                 return existing;
             }
 

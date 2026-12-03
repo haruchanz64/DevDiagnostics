@@ -1,7 +1,7 @@
 {
   "name": "com.haruchanz64.diagnostics",
   "version": "1.0.0",
-  "displayName": "Haru Diagnostics",
+  "displayName": "Diagnostics",
   "description": "In-game Unity bug reporter, repro capture, and developer command console with automatic release-build command stripping, .zip bundles, and a UI Toolkit editor window.",
   "unity": "6000.0",
   "license": "MIT",
@@ -22,7 +22,7 @@
   },
   "samples": [
     {
-      "displayName": "Haru Diagnostics",
+      "displayName": "Diagnostics",
       "description": "In-game Unity bug reporter, repro capture, and developer command console with automatic release-build command stripping, .zip bundles, and a UI Toolkit editor window.",
       "path": "Samples~/BasicIntegration"
     }

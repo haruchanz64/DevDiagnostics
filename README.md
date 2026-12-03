@@ -1,4 +1,4 @@
-# Haru.Diagnostics
+# Diagnostics
 
 Unity developer QA suite combining an always-active In-Game Bug Reporter & Repro Capture system with a release-stripped Debug Command Console and a UI Toolkit Editor Workbench.
 
@@ -6,8 +6,8 @@ Unity developer QA suite combining an always-active In-Game Bug Reporter & Repro
 
 - **Zero hard dependencies:** Core runtime compiles with zero external packages. `com.unity.inputsystem` is strictly optional and auto-wired via `versionDefines` (`DEVQA_INPUT_SYSTEM`), with Legacy Input Manager fallback and custom input hooks (`DevQAInputHooks`).
 - **Release-build command stripping:**
-  - `Haru.Diagnostics.BugReporting` is active in **all builds** (Editor, Development, and Release).
-  - `Haru.Diagnostics.Commands` and `Haru.Diagnostics.Console` keep all public APIs (`[DebugCommand]`, `IDebugCommandProvider`, `DevConsoleController.RegisterCommand`, etc.) compiling cleanly in every build, while runtime command discovery, execution, and console IMGUI rendering are guarded by `UNITY_EDITOR || DEVELOPMENT_BUILD || DEVQA_ALLOW_COMMANDS_IN_RELEASE`.
+  - `Diagnostics.BugReporting` is active in **all builds** (Editor, Development, and Release).
+  - `Diagnostics.Commands` and `Diagnostics.Console` keep all public APIs (`[DebugCommand]`, `IDebugCommandProvider`, `DevConsoleController.RegisterCommand`, etc.) compiling cleanly in every build, while runtime command discovery, execution, and console IMGUI rendering are guarded by `UNITY_EDITOR || DEVELOPMENT_BUILD || DEVQA_ALLOW_COMMANDS_IN_RELEASE`.
 - **Console ↔ Bug Reporter cross-integration:**
   - Built-in `bugreport` console command (`bugreport`, `bugreport "Title" "Description"`, or `bugreport --submit "Title" ["Description"]`).
   - Automatic attachment of debug console command history and output lines (`console_history.txt` & `console_history.json`) inside exported `.zip` bug bundles.
@@ -25,12 +25,12 @@ Unity developer QA suite combining an always-active In-Game Bug Reporter & Repro
 
 ## Installation
 
-Add `Haru.Diagnostics` to `Packages/manifest.json`:
+Add `Diagnostics` to `Packages/manifest.json`:
 
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.diagnostics": "file:../Plugins/Haru.Diagnostics"
+    "com.haruchanz64.diagnostics": "file:../Plugins/Diagnostics"
   }
 }
 ```
@@ -48,10 +48,10 @@ Add `Haru.Diagnostics` to `Packages/manifest.json`:
 
 | Assembly | Root Namespace | Notes |
 | :--- | :--- | :--- |
-| `Haru.Diagnostics.Runtime` | `Haru.Diagnostics` | Zero external references; contains `Haru.Diagnostics.BugReporting`, `Haru.Diagnostics.Commands`, and `Haru.Diagnostics.Console`. |
-| `Haru.Diagnostics.InputSystem` | `Haru.Diagnostics.InputSystemBridge` | Auto-compiled only when `com.unity.inputsystem >= 1.0.0` is installed (`DEVQA_INPUT_SYSTEM`). |
-| `Haru.Diagnostics.Editor` | `Haru.Diagnostics.Editor` | Unified UI Toolkit Workbench (`DevQAWorkbenchWindow`), `BugReporterConfigEditor`, and `DevConsoleSceneUtility`. |
-| `Haru.Diagnostics.Editor.Tests` | `Haru.Diagnostics.Tests` | EditMode NUnit test suite covering ring buffers, `.zip` round-trips, tokenizer/history, typed commands, `bugreport` command, and Editor utilities. |
+| `Diagnostics.Runtime` | `Diagnostics` | Zero external references; contains `Diagnostics.BugReporting`, `Diagnostics.Commands`, and `Diagnostics.Console`. |
+| `Diagnostics.InputSystem` | `Diagnostics.InputSystemBridge` | Auto-compiled only when `com.unity.inputsystem >= 1.0.0` is installed (`DEVQA_INPUT_SYSTEM`). |
+| `Diagnostics.Editor` | `Diagnostics.Editor` | Unified UI Toolkit Workbench (`DevQAWorkbenchWindow`), `BugReporterConfigEditor`, and `DevConsoleSceneUtility`. |
+| `Diagnostics.Editor.Tests` | `Diagnostics.Tests` | EditMode NUnit test suite covering ring buffers, `.zip` round-trips, tokenizer/history, typed commands, `bugreport` command, and Editor utilities. |
 
 ## Code Examples
 
@@ -59,7 +59,7 @@ Add `Haru.Diagnostics` to `Packages/manifest.json`:
 
 ```csharp
 using System.Collections.Generic;
-using Haru.Diagnostics.BugReporting;
+using Diagnostics.BugReporting;
 using UnityEngine;
 
 public sealed class PlayerContextProvider : MonoBehaviour, IBugContextProvider
@@ -79,8 +79,8 @@ public sealed class PlayerContextProvider : MonoBehaviour, IBugContextProvider
 ### Static `[DebugCommand]` with Typed Arguments
 
 ```csharp
-using Haru.Diagnostics.Commands;
-using Haru.Diagnostics.Console;
+using Diagnostics.Commands;
+using Diagnostics.Console;
 using UnityEngine;
 
 public static class GameplayCheats

@@ -1,6 +1,6 @@
-using Haru.Diagnostics.Console;
+using Diagnostics.Console;
 
-namespace Haru.Diagnostics.Commands
+namespace Diagnostics.Commands
 {
     /// <summary>
     /// Built-in provider registering the <c>clear</c> command, which empties the active <see cref="DevConsoleController"/> output buffer.

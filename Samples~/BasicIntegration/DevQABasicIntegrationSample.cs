@@ -1,13 +1,13 @@
 using System.Collections.Generic;
-using Haru.Diagnostics.BugReporting;
-using Haru.Diagnostics.Commands;
-using Haru.Diagnostics.Console;
+using Diagnostics.BugReporting;
+using Diagnostics.Commands;
+using Diagnostics.Console;
 using UnityEngine;
 
-namespace Haru.Diagnostics.Samples
+namespace Diagnostics.Samples
 {
     /// <summary>
-    /// Combined Haru.Diagnostics sample demonstrating:
+    /// Combined Diagnostics sample demonstrating:
     /// <list type="bullet">
     /// <item>Attaching custom gameplay diagnostics via <see cref="IBugContextProvider"/>.</item>
     /// <item>Registering runtime commands via <see cref="DevConsoleController.RegisterCommand"/>.</item>

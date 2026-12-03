@@ -2,9 +2,9 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
-using Haru.Diagnostics.Commands;
+using Diagnostics.Commands;
 
-namespace Haru.Diagnostics.Console
+namespace Diagnostics.Console
 {
     /// <summary>
     /// Outcome classification returned when executing a command line through <see cref="DebugCommandRegistry"/>.

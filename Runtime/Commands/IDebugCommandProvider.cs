@@ -1,4 +1,4 @@
-namespace Haru.Diagnostics.Commands
+namespace Diagnostics.Commands
 {
     /// <summary>
     /// Supplies a <see cref="DebugCommandBase"/> definition for automatic reflection discovery.

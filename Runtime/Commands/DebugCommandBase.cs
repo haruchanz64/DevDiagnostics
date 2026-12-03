@@ -1,6 +1,6 @@
 using System;
 
-namespace Haru.Diagnostics.Commands
+namespace Diagnostics.Commands
 {
     /// <summary>
     /// Base class for all debug commands stored and dispatched by <see cref="Console.DebugCommandRegistry"/>.

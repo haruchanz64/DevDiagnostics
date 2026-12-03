@@ -1,8 +1,12 @@
 {
-  "name": "Haru.Diagnostics.Runtime",
-  "rootNamespace": "Haru.Diagnostics",
-  "references": [],
-  "includePlatforms": [],
+  "name": "Diagnostics.Editor",
+  "rootNamespace": "Diagnostics.Editor",
+  "references": [
+    "Diagnostics.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
   "excludePlatforms": [],
   "allowUnsafeCode": false,
   "overrideReferences": false,

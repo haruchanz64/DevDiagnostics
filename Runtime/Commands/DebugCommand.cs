@@ -1,6 +1,6 @@
 using System;
 
-namespace Haru.Diagnostics.Commands
+namespace Diagnostics.Commands
 {
     /// <summary>
     /// Parameterless debug command that invokes an <see cref="Action"/> delegate.
