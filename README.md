@@ -30,7 +30,7 @@ Add `Diagnostics` to `Packages/manifest.json`:
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.diagnostics": "file:../Plugins/Diagnostics"
+    "com.haruchanz64.diagnostics": "file:../Plugins/unity-bug-reporter-console"
   }
 }
 ```
