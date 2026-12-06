@@ -1,4 +1,4 @@
-# Diagnostics
+# unity-bug-reporter-console
 
 Unity developer QA suite combining an always-active In-Game Bug Reporter & Repro Capture system with a release-stripped Debug Command Console and a UI Toolkit Editor Workbench.
 
@@ -25,7 +25,19 @@ Unity developer QA suite combining an always-active In-Game Bug Reporter & Repro
 
 ## Installation
 
-Add `Diagnostics` to `Packages/manifest.json`:
+### Unity Package Manager (Git URL)
+
+1. Open **Window > Package Manager** in Unity 6 (`6000.0+`).
+2. Click **+** (top-left) and choose **Install package from git URL...**.
+3. Enter:
+
+```text
+https://github.com/haruchanz64/unity-bug-reporter-console.git
+```
+
+### Local package
+
+Add `com.haruchanz64.diagnostics` to `Packages/manifest.json`:
 
 ```json
 {
