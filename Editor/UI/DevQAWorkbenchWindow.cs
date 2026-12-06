@@ -1546,7 +1546,7 @@ namespace Diagnostics.Editor.UI
 
         private static void AttachStyles(VisualElement target)
         {
-            const string pkgPath = "Packages/com.haruchanz64.diagnostics/Editor/UI/DevQAWorkbenchStyles.uss";
+            const string pkgPath = "Packages/com.haruchanz64.bug-reporter-console/Editor/UI/DevQAWorkbenchStyles.uss";
             var sheet = AssetDatabase.LoadAssetAtPath<StyleSheet>(pkgPath);
             if (sheet == null)
             {

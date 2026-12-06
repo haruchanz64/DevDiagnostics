@@ -1,5 +1,5 @@
 {
-  "name": "com.haruchanz64.diagnostics",
+  "name": "com.haruchanz64.bug-reporter-console",
   "version": "1.0.0",
   "displayName": "Diagnostics",
   "description": "In-game Unity bug reporter, repro capture, and developer command console with automatic release-build command stripping, .zip bundles, and a UI Toolkit editor window.",

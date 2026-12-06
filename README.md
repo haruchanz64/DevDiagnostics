@@ -37,12 +37,12 @@ https://github.com/haruchanz64/unity-bug-reporter-console.git
 
 ### Local package
 
-Add `com.haruchanz64.diagnostics` to `Packages/manifest.json`:
+Add `com.haruchanz64.bug-reporter-console` to `Packages/manifest.json`:
 
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.diagnostics": "file:../Plugins/unity-bug-reporter-console"
+    "com.haruchanz64.bug-reporter-console": "file:../Plugins/unity-bug-reporter-console"
   }
 }
 ```
