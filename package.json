@@ -23,13 +23,8 @@
   "samples": [
           {
             "displayName": "Sample Scene",
-            "description": "Ready-to-play SampleScene with BugReporter, DevConsoleController, custom IBugContextProvider, and sample runtime console commands.",
+            "description": "Ready-to-play SampleScene with BugReporter, DevConsoleController, and bundled IBugContextProvider and command sample scripts.",
             "path": "Samples~/SampleScene"
-          },
-          {
-            "displayName": "Basic Integration",
-            "description": "Example MonoBehaviour demonstrating IBugContextProvider and runtime/attribute Dev Console commands.",
-            "path": "Samples~/BasicIntegration"
           }
         ]
 }
