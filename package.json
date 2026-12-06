@@ -1,30 +1,35 @@
 {
-  "name": "com.haruchanz64.bug-reporter-console",
-  "version": "1.0.0",
-  "displayName": "Diagnostics",
-  "description": "In-game Unity bug reporter, repro capture, and developer command console with automatic release-build command stripping, .zip bundles, and a UI Toolkit editor window.",
-  "unity": "6000.0",
-  "license": "MIT",
-  "keywords": [
-    "bug-reporter",
-    "debug",
-    "console",
-    "command",
-    "qa",
-    "playtesting",
-    "repro",
-    "diagnostics",
-    "unity-tool"
-  ],
-  "author": {
-    "name": "haruchanz64",
-    "url": "https://haruchanz64.github.io"
-  },
-  "samples": [
-    {
-      "displayName": "Diagnostics",
-      "description": "In-game Unity bug reporter, repro capture, and developer command console with automatic release-build command stripping, .zip bundles, and a UI Toolkit editor window.",
-      "path": "Samples~/BasicIntegration"
-    }
-  ]
+  "name":  "com.haruchanz64.bug-reporter-console",
+  "version":  "1.0.0",
+  "displayName":  "Diagnostics",
+  "description":  "In-game Unity bug reporter, repro capture, and developer command console with automatic release-build command stripping, .zip bundles, and a UI Toolkit editor window.",
+  "unity":  "6000.0",
+  "license":  "MIT",
+  "keywords":  [
+          "bug-reporter",
+          "debug",
+          "console",
+          "command",
+          "qa",
+          "playtesting",
+          "repro",
+          "diagnostics",
+          "unity-tool"
+        ],
+  "author":  {
+          "name":  "haruchanz64",
+          "url":  "https://haruchanz64.github.io"
+        },
+  "samples":  [
+          {
+            "displayName":  "Sample Scene",
+            "description":  "Ready-to-play SampleScene with BugReporter, DevConsoleController, custom IBugContextProvider, and sample runtime console commands.",
+            "path":  "Samples~/SampleScene"
+          },
+          {
+            "displayName":  "Diagnostics",
+            "description":  "In-game Unity bug reporter, repro capture, and developer command console with automatic release-build command stripping, .zip bundles, and a UI Toolkit editor window.",
+            "path":  "Samples~/BasicIntegration"
+          }
+        ]
 }
