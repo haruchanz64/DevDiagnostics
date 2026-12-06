@@ -1,4 +1,4 @@
-# unity-bug-reporter-console
+# DevDiagnostics
 
 Unity developer QA suite combining an always-active In-Game Bug Reporter & Repro Capture system with a release-stripped Debug Command Console and a UI Toolkit Editor Workbench.
 
@@ -32,17 +32,17 @@ Unity developer QA suite combining an always-active In-Game Bug Reporter & Repro
 3. Enter:
 
 ```text
-https://github.com/haruchanz64/unity-bug-reporter-console.git
+https://github.com/haruchanz64/DevDiagnostics.git
 ```
 
 ### Local package
 
-Add `com.haruchanz64.bug-reporter-console` to `Packages/manifest.json`:
+Add `com.haruchanz64.dev-diagnostics` to `Packages/manifest.json`:
 
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.bug-reporter-console": "file:../Plugins/unity-bug-reporter-console"
+    "com.haruchanz64.dev-diagnostics": "file:../Plugins/DevDiagnostics"
   }
 }
 ```

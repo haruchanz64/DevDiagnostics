@@ -1,7 +1,7 @@
 {
-  "name": "com.haruchanz64.bug-reporter-console",
+  "name": "com.haruchanz64.dev-diagnostics",
   "version": "1.0.0",
-  "displayName": "Diagnostics",
+  "displayName": "DevDiagnostics",
   "description": "In-game Unity bug reporter, repro capture, and developer command console with automatic release-build command stripping, .zip bundles, and a UI Toolkit editor window.",
   "unity": "6000.0",
   "license": "MIT",
