@@ -22,9 +22,9 @@
        },
   "samples": [
           {
-            "displayName": "Sample Scene",
+            "displayName": "Sample",
             "description": "Ready-to-play SampleScene with BugReporter, DevConsoleController, and bundled IBugContextProvider and command sample scripts.",
-            "path": "Samples~/SampleScene"
+            "path": "Samples~/Sample"
           }
         ]
 }
