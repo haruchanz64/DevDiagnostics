@@ -1,4 +1,4 @@
-# DevDiagnostics
+# DeveloperDiagnostics
 
 Unity developer QA suite combining an always-active In-Game Bug Reporter & Repro Capture system with a release-stripped Debug Command Console and a UI Toolkit Editor Workbench.
 
@@ -32,7 +32,7 @@ Unity developer QA suite combining an always-active In-Game Bug Reporter & Repro
 3. Enter:
 
 ```text
-https://github.com/haruchanz64/DevDiagnostics.git
+https://github.com/haruchanz64/DeveloperDiagnostics.git
 ```
 
 ### Local package
@@ -42,7 +42,7 @@ Add `com.haruchanz64.dev-diagnostics` to `Packages/manifest.json`:
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.dev-diagnostics": "file:../Plugins/DevDiagnostics"
+    "com.haruchanz64.developer-diagnostics": "file:../Plugins/DeveloperDiagnostics"
   }
 }
 ```
