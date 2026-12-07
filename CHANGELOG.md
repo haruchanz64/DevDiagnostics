@@ -2,7 +2,7 @@
 
 All notable changes to this package will be documented in this file.
 
-## [1.0.0] - 2026-11-28
+## [1.0.0] - 2026-06-22
 ### Added
 - Initial unified Unity 6 release merging `BugReportToolkit` and `DebugCommandSystem` under `com.haruchanz64.devqa-toolkit` (`DevQAToolkit.*` namespaces).
 - Zero-dependency runtime architecture with optional `DevQAToolkit.InputSystem` bridge compiled automatically via `versionDefines` (`DEVQA_INPUT_SYSTEM`).
