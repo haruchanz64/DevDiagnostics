@@ -12,7 +12,7 @@ namespace Diagnostics.Editor
         /// <summary>
         /// Menu entry under Tools that ensures a <see cref="DevConsoleController"/> exists in the active scene.
         /// </summary>
-        [MenuItem("Tools/Bug Reporter Console/Add DevConsoleController to Scene", false, 162)]
+        [MenuItem("Tools/Developer Diagnostics/Add DevConsoleController to Scene", false, 162)]
         public static void AddDevConsoleControllerFromToolsMenu()
         {
             EnsureDevConsoleControllerInScene();
@@ -23,7 +23,7 @@ namespace Diagnostics.Editor
         /// and aligns it under the selected parent if newly created or moved.
         /// </summary>
         /// <param name="menuCommand">Unity menu command providing the optional parent <see cref="GameObject"/> context.</param>
-        [MenuItem("GameObject/Bug Reporter Console/DevConsoleController", false, 10)]
+        [MenuItem("GameObject/Developer Diagnostics/DevConsoleController", false, 10)]
         public static void AddDevConsoleControllerFromGameObjectMenu(MenuCommand menuCommand)
         {
             var controller = EnsureDevConsoleControllerInScene();

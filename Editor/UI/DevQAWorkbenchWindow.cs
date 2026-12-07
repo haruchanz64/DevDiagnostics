@@ -88,7 +88,7 @@ namespace Diagnostics.Editor.UI
         /// <summary>
         /// Opens or focuses the Diagnostics Editor Workbench window.
         /// </summary>
-        [MenuItem("Tools/Bug Reporter Console/DevQA Workbench", false, 160)]
+        [MenuItem("Tools/Developer Diagnostics/Developer Diagnostics Workbench", false, 160)]
         public static void ShowWindow()
         {
             ShowWindow(0);
@@ -115,7 +115,7 @@ namespace Diagnostics.Editor.UI
         /// <summary>
         /// Ensures the effective local bug reports folder exists and reveals it in the OS file browser.
         /// </summary>
-        [MenuItem("Tools/Bug Reporter Console/Open Local Bug Reports Folder", false, 161)]
+        [MenuItem("Tools/Developer Diagnostics/Open Local Bug Reports Folder", false, 161)]
         public static void OpenLocalReportsFolder()
         {
             string dir = ResolveEffectiveReportsDirectory(FindDefaultConfig());

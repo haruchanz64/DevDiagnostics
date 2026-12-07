@@ -11,8 +11,8 @@ namespace Diagnostics.Editor
     [InitializeOnLoad]
     public sealed class QuickStartGuideWindow : EditorWindow
     {
-        private const string PackageId = "com.haruchanz64.bug-reporter-console";
-        private const string PrimaryMenuPath = "Tools/Bug Reporter Console/DevQA Workbench";
+        private const string PackageId = "com.haruchanz64.developer-diagnostics";
+        private const string PrimaryMenuPath = "Tools/Developer Diagnostics/Developer Diagnostics Workbench";
         private static string ShownPrefKey => $"HaruChanZ64.QuickStartShown.{PackageId}.{Application.dataPath.GetHashCode()}";
 
         static QuickStartGuideWindow()
@@ -35,10 +35,9 @@ namespace Diagnostics.Editor
             }
         }
 
-        [MenuItem("Tools/Bug Reporter Console/Quick Start Guide", false, 163)]
         public static void OpenWindow()
         {
-            var window = GetWindow<QuickStartGuideWindow>(true, "Bug Reporter Console — Quick Start");
+            var window = GetWindow<QuickStartGuideWindow>(true, "Developer Diagnostics — Quick Start");
             window.minSize = new Vector2(460f, 340f);
             window.maxSize = new Vector2(640f, 520f);
             window.Show();
@@ -52,7 +51,7 @@ namespace Diagnostics.Editor
             root.style.paddingLeft = 16;
             root.style.paddingRight = 16;
 
-            var title = new Label("Bug Reporter Console — Quick Start Guide");
+            var title = new Label("Developer Diagnostics — Quick Start Guide");
             title.style.fontSize = 16;
             title.style.unityFontStyleAndWeight = FontStyle.Bold;
             title.style.marginBottom = 4;
@@ -67,10 +66,10 @@ namespace Diagnostics.Editor
             var scroll = new ScrollView { style = { flexGrow = 1 } };
             string[] steps =
             {
-                "1. Add a controller to your scene via GameObject > Bug Reporter Console > DevConsoleController (or Tools > Bug Reporter Console > Add DevConsoleController to Scene).",
+                "1. Add a controller to your scene via GameObject > Developer Diagnostics > DevConsoleController (or Tools > Developer Diagnostics > Add DevConsoleController to Scene).",
                 "2. Register custom developer commands using the console command attributes.",
-                "3. Open Tools > Bug Reporter Console > DevQA Workbench to inspect captured logs and bug report bundles.",
-                "4. Use Tools > Bug Reporter Console > Open Local Bug Reports Folder to view exported .zip repros."
+                "3. Open Tools > Developer Diagnostics > Developer Diagnostics Workbench to inspect captured logs and bug report bundles.",
+                "4. Use Tools > Developer Diagnostics > Open Local Bug Reports Folder to view exported .zip repros."
             };
 
             for (int i = 0; i < steps.Length; i++)
@@ -90,7 +89,7 @@ namespace Diagnostics.Editor
                 Close();
             })
             {
-                text = "Open DevQA Workbench",
+                text = "Open Developer Diagnostics Workbench",
                 style = { flexGrow = 1, height = 28 }
             };
 
